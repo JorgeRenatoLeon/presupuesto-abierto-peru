@@ -128,3 +128,19 @@ def test_the_current_year_comes_from_the_daily_file(monkeypatch, sin_red):
     monkeypatch.setattr(U.lake, "is_known", lambda *a: True)  # only which file is asked for matters here
     U.update([AHORA.year, AHORA.year - 1], ["gasto"])
     assert pedidos == [(AHORA.year, True), (AHORA.year - 1, False)]
+
+
+def test_an_unfinished_file_is_skipped_not_fatal(monkeypatch, sin_red):
+    """12 Dec 2026: MEF published 2026-Gasto-Diario.csv with 0 bytes, and the run failed."""
+    m = _manifest(dias_desde_ingesta=2)
+    m["datasets"]["gasto"][str(AHORA.year)]["publications"]["20260903T200428Z"]["source"].update(
+        name=SRC["name"], size=8_000_000_000)
+    monkeypatch.setattr(U.lake, "load_manifest", lambda: m)
+    for tamano in (0, 3_000_000_000):  # empty, and well under the last one of the same name
+        monkeypatch.setattr(U, "resolve_source", lambda ds, y, **kw: {**SRC, "size": tamano})
+        assert U.update([AHORA.year], ["gasto"]) == []
+    assert sin_red == [], "nothing downloaded or ingested from an unfinished file"
+    monkeypatch.setattr(U.Path, "unlink", lambda self, missing_ok=False: None)
+    monkeypatch.setattr(U, "resolve_source", lambda ds, y, **kw: SRC)  # a full file the next day
+    U.update([AHORA.year], ["gasto"])
+    assert ("fetch", SRC["name"]) in sin_red

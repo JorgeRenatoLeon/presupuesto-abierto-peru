@@ -60,9 +60,9 @@ await paso("municipality", async () => {
   await page.getByRole("button", { name: "¿En qué exactamente?" }).first().click();
   const detalle = page.locator(".detalle-item").first();
   await detalle.waitFor();
-  check(await detalle.locator("li").count() > 1 && await detalle.getByText("Qué se compra o se paga").isVisible(),
+  check(await detalle.locator("li").count() > 1 && await detalle.getByRole("heading", { name: "Qué se compra o se paga", exact: true }).isVisible(),
         "entity: an activity opens its metas, expense types and sources");
-  check(await detalle.getByText("De dónde sale el dinero").isVisible(), "entity: the detail says where the money comes from");
+  check(await detalle.getByRole("heading", { name: "De dónde sale el dinero", exact: true }).isVisible(), "entity: the detail says where the money comes from");
   check(await detalle.locator(".parte .parte-barra").count() > 1, "entity: each expense type shows its share of the activity");
   const proyecto = page.locator("details[open] .items li", { has: page.locator(".etiqueta-tipo.proyecto") }).first();
   check(await proyecto.count() === 1, "entity: Transporte lists its projects");
@@ -70,7 +70,8 @@ await paso("municipality", async () => {
   await proyecto.locator(".ct-del-proyecto").waitFor({ timeout: 15000 });
   check(true, "entity: a project's detail shows its own contracts (by CUI)");
   await proyecto.locator(".obra-entera").waitFor({ timeout: 15000 });
-  check(await proyecto.locator(".obra-entera").getByText("Costo total").isVisible(),
+  // the label exactly: MEF's progress reports quoted inside the block can say "costo total" too (Nov 2026)
+  check(await proyecto.locator(".obra-entera").getByText("Costo total", { exact: true }).isVisible(),
         "entity: a project's detail shows the whole project (total cost, spent since it began), not just this year");
   await sinScroll("entidad/300790 (detail open)");
   await page.locator("details[open] .desglose-panel > .cerrar-panel", { hasText: "Cerrar «Transporte»" }).click();
@@ -409,7 +410,7 @@ await paso("other pages", async () => {
     await page.goto(`${BASE}${p}`);
     await sinScroll(p);
   }
-  check(await page.goto(`${BASE}/glosario/`).then(() => page.getByText("Devengado (gastado)").isVisible()), "glosario: terms render");
+  check(await page.goto(`${BASE}/glosario/`).then(() => page.getByText("Devengado (gastado)", { exact: true }).isVisible()), "glosario: terms render");
   const r = await page.goto(`${BASE}/404.html`);
   check(!!r?.ok() && await page.getByLabel("Busca tu municipalidad").isVisible(), "404 page offers the municipality search");
 });

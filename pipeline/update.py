@@ -73,6 +73,23 @@ def dias_desde_ingesta(m: dict, dataset: str, year: int) -> float | None:
     return (datetime.now(timezone.utc) - max(fechas)).total_seconds() / 86400 if fechas else None
 
 
+MIN_BYTES = 1_000_000  # MEF's files run from hundreds of MB to 10 GB
+
+
+def incompleto(m: dict, dataset: str, year: int, src: dict) -> str | None:
+    """Why the file on MEF's server looks unfinished, or None. MEF publishes a file before it has
+    finished writing it (12 Dec 2026: 2026-Gasto-Diario.csv was 0 bytes): empty, or under half the
+    size of the last file of the same name we ingested. The update keeps what it has and the next
+    run tries again, instead of failing."""
+    if src["size"] < MIN_BYTES:
+        return f"{src['size']:,} bytes"
+    previos = [p["source"]["size"] for p in m["datasets"].get(dataset, {}).get(str(year), {}).get("publications", {}).values()
+               if p.get("source", {}).get("name") == src["name"] and p["source"].get("size")]
+    if previos and src["size"] < max(previos) / 2:
+        return f"{src['size']/1e6:,.0f} MB, the last one was {max(previos)/1e6:,.0f} MB"
+    return None
+
+
 def update(years: list[int], datasets: list[str], keep_raw: bool = False,
            ignorar_cadencia: bool = False) -> list[tuple[str, int, str]]:
     """Check MEF for each dataset-year; ingest new publications. Returns [(dataset, year, pub)]."""
@@ -95,6 +112,10 @@ def update(years: list[int], datasets: list[str], keep_raw: bool = False,
             if not ignorar_cadencia and dias is not None and dias < cadencia:
                 print(f"  {ds} {year}: MEF republished {src['name']} ({src['last_modified']}); last ingest "
                       f"{dias:.1f} days ago, next in {cadencia - dias:.1f} (cadence {cadencia} days)")
+                continue
+            if motivo := incompleto(m, ds, year, src):
+                print(f"  WARN {ds} {year}: {src['name']} ({src['last_modified']}) looks unfinished ({motivo}); "
+                      f"keeping the current data, the next run tries again")
                 continue
             print(f"  {ds} {year}: NEW publication {src['name']} {src['last_modified']} "
                   f"({src['size']/1e6:,.0f} MB)", flush=True)
