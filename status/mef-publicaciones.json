@@ -2792,9 +2792,296 @@
         }
        }
       }
+     },
+     "20261215T134532Z": {
+      "source": {
+       "name": "2026-Gasto-Diario.csv",
+       "etag": "\"25bb9aed1-662ac5f4774b9\"",
+       "size": 10128830161,
+       "last_modified": "Tue, 15 Dec 2026 13:45:32 GMT"
+      },
+      "rows": 2898785,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "257561619143.00",
+       "MONTO_PIM": "303946312946.00",
+       "MONTO_CERTIFICADO_ANUAL": "289183060225.81",
+       "MONTO_COMPROMETIDO_ANUAL": "277872749356.44",
+       "MONTO_DEVENGADO_ANUAL": "256253113418.65",
+       "MONTO_GIRADO_ANUAL": "250159656451.16",
+       "MONTO_DEVENGADO_ENERO": "21917558425.02",
+       "MONTO_DEVENGADO_FEBRERO": "23897579361.23",
+       "MONTO_DEVENGADO_MARZO": "19846390602.76",
+       "MONTO_DEVENGADO_ABRIL": "20050914980.53",
+       "MONTO_DEVENGADO_MAYO": "19255672860.98",
+       "MONTO_DEVENGADO_JUNIO": "19561374215.53",
+       "MONTO_DEVENGADO_JULIO": "21752968868.10",
+       "MONTO_DEVENGADO_AGOSTO": "28497870840.49",
+       "MONTO_DEVENGADO_SEPTIEMBRE": "21726875487.11",
+       "MONTO_DEVENGADO_OCTUBRE": "19904654604.34",
+       "MONTO_DEVENGADO_NOVIEMBRE": "25382831030.98",
+       "MONTO_DEVENGADO_DICIEMBRE": "14458422141.58",
+       "MONTO_COMPROMETIDO_ANUAL_MESES": "277872749356.44",
+       "MONTO_COMPROMETIDO_MENSUAL_MESES": "267145234834.21"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-15T17:19:32Z"
+     },
+     "20261216T134039Z": {
+      "source": {
+       "name": "2026-Gasto-Diario.csv",
+       "etag": "\"25ef9251d-662c06ba1a699\"",
+       "size": 10183320861,
+       "last_modified": "Wed, 16 Dec 2026 13:40:39 GMT"
+      },
+      "rows": 2905374,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "257561619143.00",
+       "MONTO_PIM": "304160451740.00",
+       "MONTO_CERTIFICADO_ANUAL": "289814674215.50",
+       "MONTO_COMPROMETIDO_ANUAL": "278383866079.32",
+       "MONTO_DEVENGADO_ANUAL": "258985974956.59",
+       "MONTO_GIRADO_ANUAL": "253942243126.11",
+       "MONTO_DEVENGADO_ENERO": "21917558425.02",
+       "MONTO_DEVENGADO_FEBRERO": "23897579361.23",
+       "MONTO_DEVENGADO_MARZO": "19846390602.76",
+       "MONTO_DEVENGADO_ABRIL": "20050914980.53",
+       "MONTO_DEVENGADO_MAYO": "19255672860.98",
+       "MONTO_DEVENGADO_JUNIO": "19561377315.53",
+       "MONTO_DEVENGADO_JULIO": "21752533841.92",
+       "MONTO_DEVENGADO_AGOSTO": "28497870840.49",
+       "MONTO_DEVENGADO_SEPTIEMBRE": "21726874328.13",
+       "MONTO_DEVENGADO_OCTUBRE": "19904632594.62",
+       "MONTO_DEVENGADO_NOVIEMBRE": "25383010462.21",
+       "MONTO_DEVENGADO_DICIEMBRE": "17191559343.17",
+       "MONTO_COMPROMETIDO_ANUAL_MESES": "278383866079.32",
+       "MONTO_COMPROMETIDO_MENSUAL_MESES": "269768641109.88"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-17T03:43:51Z"
+     },
+     "20261217T134856Z": {
+      "source": {
+       "name": "2026-Gasto-Diario.csv",
+       "etag": "\"26198b51e-662d4a71f0ddc\"",
+       "size": 10227332382,
+       "last_modified": "Thu, 17 Dec 2026 13:48:56 GMT"
+      },
+      "rows": 2911565,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "257561619143.00",
+       "MONTO_PIM": "304347522218.00",
+       "MONTO_CERTIFICADO_ANUAL": "290398316006.93",
+       "MONTO_COMPROMETIDO_ANUAL": "278797925159.71",
+       "MONTO_DEVENGADO_ANUAL": "260499889771.47",
+       "MONTO_GIRADO_ANUAL": "255344756684.74",
+       "MONTO_DEVENGADO_ENERO": "21917558425.02",
+       "MONTO_DEVENGADO_FEBRERO": "23897579361.23",
+       "MONTO_DEVENGADO_MARZO": "19846387602.76",
+       "MONTO_DEVENGADO_ABRIL": "20050914980.53",
+       "MONTO_DEVENGADO_MAYO": "19255672860.98",
+       "MONTO_DEVENGADO_JUNIO": "19561377315.53",
+       "MONTO_DEVENGADO_JULIO": "21752967220.50",
+       "MONTO_DEVENGADO_AGOSTO": "28497870900.49",
+       "MONTO_DEVENGADO_SEPTIEMBRE": "21726878569.75",
+       "MONTO_DEVENGADO_OCTUBRE": "19904720990.16",
+       "MONTO_DEVENGADO_NOVIEMBRE": "25383184023.52",
+       "MONTO_DEVENGADO_DICIEMBRE": "18704777521.00",
+       "MONTO_COMPROMETIDO_ANUAL_MESES": "278797925159.71",
+       "MONTO_COMPROMETIDO_MENSUAL_MESES": "271010676699.62"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-18T02:51:21Z"
+     },
+     "20261218T134008Z": {
+      "source": {
+       "name": "2026-Gasto-Diario.csv",
+       "etag": "\"264258d15-662e8a5770d9e\"",
+       "size": 10270117141,
+       "last_modified": "Fri, 18 Dec 2026 13:40:08 GMT"
+      },
+      "rows": 2918068,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "257561619143.00",
+       "MONTO_PIM": "304461856426.00",
+       "MONTO_CERTIFICADO_ANUAL": "291016740221.56",
+       "MONTO_COMPROMETIDO_ANUAL": "279765429471.80",
+       "MONTO_DEVENGADO_ANUAL": "262039726789.36",
+       "MONTO_GIRADO_ANUAL": "256808338636.81",
+       "MONTO_DEVENGADO_ENERO": "21917558425.02",
+       "MONTO_DEVENGADO_FEBRERO": "23897579361.23",
+       "MONTO_DEVENGADO_MARZO": "19846390602.76",
+       "MONTO_DEVENGADO_ABRIL": "20050914980.53",
+       "MONTO_DEVENGADO_MAYO": "19255671778.97",
+       "MONTO_DEVENGADO_JUNIO": "19561375944.53",
+       "MONTO_DEVENGADO_JULIO": "21752878811.28",
+       "MONTO_DEVENGADO_AGOSTO": "28497890825.49",
+       "MONTO_DEVENGADO_SEPTIEMBRE": "21727057261.85",
+       "MONTO_DEVENGADO_OCTUBRE": "19904734952.40",
+       "MONTO_DEVENGADO_NOVIEMBRE": "25383306934.28",
+       "MONTO_DEVENGADO_DICIEMBRE": "20244366911.02",
+       "MONTO_COMPROMETIDO_ANUAL_MESES": "279765429471.80",
+       "MONTO_COMPROMETIDO_MENSUAL_MESES": "272411920701.62"
+      },
+      "snapshot": true,
+      "ingested_at": "2026-12-19T02:45:06Z",
+      "cambios": {
+       "respecto_a": "20261211T134640Z",
+       "lineas": {
+        "nueva": 103694,
+        "eliminada": 2334,
+        "presupuesto_modificado": 128885
+       },
+       "campos_modificados": {
+        "MONTO_PIA": 1286,
+        "MONTO_PIM": 128811,
+        "MONTO_CERTIFICADO_ANUAL": 154626,
+        "MONTO_COMPROMETIDO_ANUAL": 177862,
+        "MONTO_DEVENGADO_FEBRERO": 4,
+        "MONTO_DEVENGADO_MARZO": 6,
+        "MONTO_DEVENGADO_ABRIL": 23,
+        "MONTO_DEVENGADO_MAYO": 10,
+        "MONTO_DEVENGADO_JUNIO": 35,
+        "MONTO_DEVENGADO_JULIO": 47,
+        "MONTO_DEVENGADO_AGOSTO": 70,
+        "MONTO_DEVENGADO_SEPTIEMBRE": 106,
+        "MONTO_DEVENGADO_OCTUBRE": 231,
+        "MONTO_DEVENGADO_NOVIEMBRE": 589,
+        "MONTO_DEVENGADO_DICIEMBRE": 261810,
+        "MONTO_DEVENGADO_ANUAL": 262131,
+        "MONTO_GIRADO_ANUAL": 255562
+       },
+       "meses_cerrados_revisados": {
+        "2": {
+         "lineas": 4,
+         "neto": "-5322.76"
+        },
+        "3": {
+         "lineas": 6,
+         "neto": "-318631.38"
+        },
+        "4": {
+         "lineas": 23,
+         "neto": "-219454.78"
+        },
+        "5": {
+         "lineas": 10,
+         "neto": "-247555.29"
+        },
+        "6": {
+         "lineas": 35,
+         "neto": "-153555.90"
+        },
+        "7": {
+         "lineas": 47,
+         "neto": "-736606.44"
+        },
+        "8": {
+         "lineas": 70,
+         "neto": "-2892096.01"
+        },
+        "9": {
+         "lineas": 106,
+         "neto": "-2577513.26"
+        },
+        "10": {
+         "lineas": 231,
+         "neto": "-2389985.08"
+        },
+        "11": {
+         "lineas": 589,
+         "neto": "-3213811.67"
+        },
+        "12": {
+         "lineas": 261810,
+         "neto": "12321453457.31"
+        }
+       },
+       "totales": {
+        "MONTO_PIA": {
+         "antes": "257561619143.00",
+         "despues": "257561619143.00"
+        },
+        "MONTO_PIM": {
+         "antes": "303407378699.00",
+         "despues": "304461856426.00"
+        },
+        "MONTO_CERTIFICADO_ANUAL": {
+         "antes": "287223340913.39",
+         "despues": "291016740221.56"
+        },
+        "MONTO_COMPROMETIDO_ANUAL": {
+         "antes": "274206213384.03",
+         "despues": "279765429471.80"
+        },
+        "MONTO_DEVENGADO_ENERO": {
+         "antes": "21917558425.02",
+         "despues": "21917558425.02"
+        },
+        "MONTO_DEVENGADO_FEBRERO": {
+         "antes": "23897579361.23",
+         "despues": "23897579361.23"
+        },
+        "MONTO_DEVENGADO_MARZO": {
+         "antes": "19846390602.76",
+         "despues": "19846390602.76"
+        },
+        "MONTO_DEVENGADO_ABRIL": {
+         "antes": "20050914896.53",
+         "despues": "20050914980.53"
+        },
+        "MONTO_DEVENGADO_MAYO": {
+         "antes": "19255672860.98",
+         "despues": "19255671778.97"
+        },
+        "MONTO_DEVENGADO_JUNIO": {
+         "antes": "19561376555.53",
+         "despues": "19561375944.53"
+        },
+        "MONTO_DEVENGADO_JULIO": {
+         "antes": "21752969710.38",
+         "despues": "21752878811.28"
+        },
+        "MONTO_DEVENGADO_AGOSTO": {
+         "antes": "28497870840.49",
+         "despues": "28497890825.49"
+        },
+        "MONTO_DEVENGADO_SEPTIEMBRE": {
+         "antes": "21726876659.90",
+         "despues": "21727057261.85"
+        },
+        "MONTO_DEVENGADO_OCTUBRE": {
+         "antes": "19904649486.88",
+         "despues": "19904734952.40"
+        },
+        "MONTO_DEVENGADO_NOVIEMBRE": {
+         "antes": "25382197985.15",
+         "despues": "25383306934.28"
+        },
+        "MONTO_DEVENGADO_DICIEMBRE": {
+         "antes": "7109612851.12",
+         "despues": "20244366911.02"
+        },
+        "MONTO_DEVENGADO_ANUAL": {
+         "antes": "248903670235.97",
+         "despues": "262039726789.36"
+        },
+        "MONTO_GIRADO_ANUAL": {
+         "antes": "244654392770.33",
+         "despues": "256808338636.81"
+        }
+       }
+      }
      }
     },
-    "latest": "20261211T134640Z"
+    "latest": "20261218T134008Z"
    },
    "2025": {
     "publications": {
@@ -3559,6 +3846,86 @@
      }
     },
     "latest": "20261018T164139Z"
+   },
+   "2017": {
+    "publications": {
+     "20261210T204412Z": {
+      "source": {
+       "name": "2017-Gasto.csv",
+       "etag": "\"1d5f17d67-6624da355848c\"",
+       "size": 7884340583,
+       "last_modified": "Thu, 10 Dec 2026 20:44:12 GMT"
+      },
+      "rows": 2105911,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "142471518545.00",
+       "MONTO_PIM": "176300549759.00",
+       "MONTO_CERTIFICADO_ANUAL": "161079975364.66",
+       "MONTO_COMPROMETIDO_ANUAL": "153594474517.07",
+       "MONTO_DEVENGADO_ANUAL": "149972317223.58",
+       "MONTO_GIRADO_ANUAL": "149404144167.49",
+       "MONTO_DEVENGADO_ENERO": "7984907716.28",
+       "MONTO_DEVENGADO_FEBRERO": "12674472417.91",
+       "MONTO_DEVENGADO_MARZO": "11042035739.63",
+       "MONTO_DEVENGADO_ABRIL": "12129214239.49",
+       "MONTO_DEVENGADO_MAYO": "10850212018.13",
+       "MONTO_DEVENGADO_JUNIO": "10781230001.08",
+       "MONTO_DEVENGADO_JULIO": "11683132815.95",
+       "MONTO_DEVENGADO_AGOSTO": "14444455319.31",
+       "MONTO_DEVENGADO_SEPTIEMBRE": "11953477377.74",
+       "MONTO_DEVENGADO_OCTUBRE": "11599632135.77",
+       "MONTO_DEVENGADO_NOVIEMBRE": "12109363136.79",
+       "MONTO_DEVENGADO_DICIEMBRE": "22720184305.50",
+       "MONTO_COMPROMETIDO_ANUAL_MESES": "153594474517.07",
+       "MONTO_COMPROMETIDO_MENSUAL_MESES": "151589903263.59"
+      },
+      "snapshot": true,
+      "ingested_at": "2026-12-13T00:26:06Z"
+     }
+    },
+    "latest": "20261210T204412Z"
+   },
+   "2016": {
+    "publications": {
+     "20261210T174422Z": {
+      "source": {
+       "name": "2016-Gasto.csv",
+       "etag": "\"1cdf6914d-6624b202d51e9\"",
+       "size": 7750455629,
+       "last_modified": "Thu, 10 Dec 2026 17:44:22 GMT"
+      },
+      "rows": 1972720,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "138490511244.00",
+       "MONTO_PIM": "158282217927.00",
+       "MONTO_CERTIFICADO_ANUAL": "144536534139.80",
+       "MONTO_COMPROMETIDO_ANUAL": "137792009934.21",
+       "MONTO_DEVENGADO_ANUAL": "136631542525.57",
+       "MONTO_GIRADO_ANUAL": "136290690231.28",
+       "MONTO_DEVENGADO_ENERO": "7264479319.60",
+       "MONTO_DEVENGADO_FEBRERO": "10890929305.75",
+       "MONTO_DEVENGADO_MARZO": "10397079566.17",
+       "MONTO_DEVENGADO_ABRIL": "9697181180.07",
+       "MONTO_DEVENGADO_MAYO": "10932855422.39",
+       "MONTO_DEVENGADO_JUNIO": "10302412258.18",
+       "MONTO_DEVENGADO_JULIO": "11759558580.20",
+       "MONTO_DEVENGADO_AGOSTO": "11670992303.17",
+       "MONTO_DEVENGADO_SEPTIEMBRE": "10728444847.13",
+       "MONTO_DEVENGADO_OCTUBRE": "10579098976.88",
+       "MONTO_DEVENGADO_NOVIEMBRE": "11305898616.53",
+       "MONTO_DEVENGADO_DICIEMBRE": "21102612149.50",
+       "MONTO_COMPROMETIDO_ANUAL_MESES": "137792009934.21",
+       "MONTO_COMPROMETIDO_MENSUAL_MESES": "137287507522.84"
+      },
+      "snapshot": true,
+      "ingested_at": "2026-12-17T15:24:54Z"
+     }
+    },
+    "latest": "20261210T174422Z"
    }
   },
   "ingreso": {
@@ -5905,9 +6272,275 @@
         }
        }
       }
+     },
+     "20261213T140124Z": {
+      "source": {
+       "name": "2026-Ingreso-Diario.csv",
+       "etag": "\"18b40158-662845c4e4319\"",
+       "size": 414450008,
+       "last_modified": "Sun, 13 Dec 2026 14:01:24 GMT"
+      },
+      "rows": 191216,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "86322078932.00",
+       "MONTO_PIM": "127668495389.00",
+       "MONTO_RECAUDADO_ANUAL": "123543668604.12",
+       "MONTO_RECAUDADO_ENERO": "30604749762.48",
+       "MONTO_RECAUDADO_FEBRERO": "15973502964.73",
+       "MONTO_RECAUDADO_MARZO": "7826643673.48",
+       "MONTO_RECAUDADO_ABRIL": "7597272945.82",
+       "MONTO_RECAUDADO_MAYO": "7135555043.77",
+       "MONTO_RECAUDADO_JUNIO": "6089209125.46",
+       "MONTO_RECAUDADO_JULIO": "14551099578.84",
+       "MONTO_RECAUDADO_AGOSTO": "14279348018.74",
+       "MONTO_RECAUDADO_SEPTIEMBRE": "6392069263.86",
+       "MONTO_RECAUDADO_OCTUBRE": "5974634788.51",
+       "MONTO_RECAUDADO_NOVIEMBRE": "5440412072.01",
+       "MONTO_RECAUDADO_DICIEMBRE": "1679171366.42"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-13T16:02:38Z"
+     },
+     "20261215T140414Z": {
+      "source": {
+       "name": "2026-Ingreso-Diario.csv",
+       "etag": "\"18cbc7aa-662aca22682e8\"",
+       "size": 416008106,
+       "last_modified": "Tue, 15 Dec 2026 14:04:14 GMT"
+      },
+      "rows": 191376,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "86322078932.00",
+       "MONTO_PIM": "127556598026.00",
+       "MONTO_RECAUDADO_ANUAL": "123886297275.88",
+       "MONTO_RECAUDADO_ENERO": "30604749762.48",
+       "MONTO_RECAUDADO_FEBRERO": "15973502964.73",
+       "MONTO_RECAUDADO_MARZO": "7826643673.48",
+       "MONTO_RECAUDADO_ABRIL": "7597272945.82",
+       "MONTO_RECAUDADO_MAYO": "7135555043.77",
+       "MONTO_RECAUDADO_JUNIO": "6089209125.46",
+       "MONTO_RECAUDADO_JULIO": "14551099578.84",
+       "MONTO_RECAUDADO_AGOSTO": "14279348018.74",
+       "MONTO_RECAUDADO_SEPTIEMBRE": "6392069263.86",
+       "MONTO_RECAUDADO_OCTUBRE": "5998795587.83",
+       "MONTO_RECAUDADO_NOVIEMBRE": "5573687706.51",
+       "MONTO_RECAUDADO_DICIEMBRE": "1864363604.36"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-15T17:20:30Z"
+     },
+     "20261216T140126Z": {
+      "source": {
+       "name": "2026-Ingreso-Diario.csv",
+       "etag": "\"18e2ee10-662c0b5f715a1\"",
+       "size": 417525264,
+       "last_modified": "Wed, 16 Dec 2026 14:01:26 GMT"
+      },
+      "rows": 191565,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "86322078932.00",
+       "MONTO_PIM": "127774404610.00",
+       "MONTO_RECAUDADO_ANUAL": "126584867442.34",
+       "MONTO_RECAUDADO_ENERO": "30604749762.48",
+       "MONTO_RECAUDADO_FEBRERO": "15973502964.73",
+       "MONTO_RECAUDADO_MARZO": "7826643673.48",
+       "MONTO_RECAUDADO_ABRIL": "7597272945.82",
+       "MONTO_RECAUDADO_MAYO": "7135555043.77",
+       "MONTO_RECAUDADO_JUNIO": "6089209165.46",
+       "MONTO_RECAUDADO_JULIO": "14551099578.84",
+       "MONTO_RECAUDADO_AGOSTO": "14279342469.73",
+       "MONTO_RECAUDADO_SEPTIEMBRE": "6392069263.86",
+       "MONTO_RECAUDADO_OCTUBRE": "6055384092.30",
+       "MONTO_RECAUDADO_NOVIEMBRE": "7950664099.91",
+       "MONTO_RECAUDADO_DICIEMBRE": "2129374381.96"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-17T03:44:36Z"
+     },
+     "20261217T140110Z": {
+      "source": {
+       "name": "2026-Ingreso-Diario.csv",
+       "etag": "\"18f634c4-662d4d2e16a7a\"",
+       "size": 418788548,
+       "last_modified": "Thu, 17 Dec 2026 14:01:10 GMT"
+      },
+      "rows": 191709,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "86322078932.00",
+       "MONTO_PIM": "127946469431.00",
+       "MONTO_RECAUDADO_ANUAL": "127077327817.26",
+       "MONTO_RECAUDADO_ENERO": "30604749762.48",
+       "MONTO_RECAUDADO_FEBRERO": "15973502964.73",
+       "MONTO_RECAUDADO_MARZO": "7826643673.48",
+       "MONTO_RECAUDADO_ABRIL": "7597272945.82",
+       "MONTO_RECAUDADO_MAYO": "7135555043.77",
+       "MONTO_RECAUDADO_JUNIO": "6089209165.46",
+       "MONTO_RECAUDADO_JULIO": "14551099578.84",
+       "MONTO_RECAUDADO_AGOSTO": "14279342469.73",
+       "MONTO_RECAUDADO_SEPTIEMBRE": "6392069263.86",
+       "MONTO_RECAUDADO_OCTUBRE": "6062655630.00",
+       "MONTO_RECAUDADO_NOVIEMBRE": "8197511868.78",
+       "MONTO_RECAUDADO_DICIEMBRE": "2367715450.31"
+      },
+      "snapshot": false,
+      "ingested_at": "2026-12-18T02:52:03Z"
+     },
+     "20261218T140113Z": {
+      "source": {
+       "name": "2026-Ingreso-Diario.csv",
+       "etag": "\"190812ce-662e8f0e1a6d7\"",
+       "size": 419959502,
+       "last_modified": "Fri, 18 Dec 2026 14:01:13 GMT"
+      },
+      "rows": 191844,
+      "mes_ult": 12,
+      "format": "monthly",
+      "totals": {
+       "MONTO_PIA": "86322078932.00",
+       "MONTO_PIM": "128048711048.00",
+       "MONTO_RECAUDADO_ANUAL": "127422709653.46",
+       "MONTO_RECAUDADO_ENERO": "30608019707.48",
+       "MONTO_RECAUDADO_FEBRERO": "15973502964.73",
+       "MONTO_RECAUDADO_MARZO": "7826643673.48",
+       "MONTO_RECAUDADO_ABRIL": "7597272945.82",
+       "MONTO_RECAUDADO_MAYO": "7135555043.77",
+       "MONTO_RECAUDADO_JUNIO": "6089209165.46",
+       "MONTO_RECAUDADO_JULIO": "14551099578.84",
+       "MONTO_RECAUDADO_AGOSTO": "14279342469.73",
+       "MONTO_RECAUDADO_SEPTIEMBRE": "6392098955.51",
+       "MONTO_RECAUDADO_OCTUBRE": "6071030819.39",
+       "MONTO_RECAUDADO_NOVIEMBRE": "8369119052.14",
+       "MONTO_RECAUDADO_DICIEMBRE": "2529815277.11"
+      },
+      "snapshot": true,
+      "ingested_at": "2026-12-19T02:46:24Z",
+      "cambios": {
+       "respecto_a": "20261211T140254Z",
+       "lineas": {
+        "nueva": 834,
+        "eliminada": 0,
+        "presupuesto_modificado": 1926
+       },
+       "campos_modificados": {
+        "MONTO_PIM": 1926,
+        "MONTO_RECAUDADO_ENERO": 1,
+        "MONTO_RECAUDADO_JUNIO": 1,
+        "MONTO_RECAUDADO_JULIO": 4,
+        "MONTO_RECAUDADO_AGOSTO": 1,
+        "MONTO_RECAUDADO_SEPTIEMBRE": 4,
+        "MONTO_RECAUDADO_OCTUBRE": 1016,
+        "MONTO_RECAUDADO_NOVIEMBRE": 5616,
+        "MONTO_RECAUDADO_DICIEMBRE": 15693,
+        "MONTO_RECAUDADO_ANUAL": 20573
+       },
+       "meses_cerrados_revisados": {
+        "1": {
+         "lineas": 1,
+         "neto": "3269945.00"
+        },
+        "6": {
+         "lineas": 1,
+         "neto": "40.00"
+        },
+        "7": {
+         "lineas": 4,
+         "neto": "-167148.16"
+        },
+        "8": {
+         "lineas": 1,
+         "neto": "-5549.01"
+        },
+        "9": {
+         "lineas": 4,
+         "neto": "29691.65"
+        },
+        "10": {
+         "lineas": 1016,
+         "neto": "77752630.30"
+        },
+        "11": {
+         "lineas": 5616,
+         "neto": "2060976589.83"
+        },
+        "12": {
+         "lineas": 15693,
+         "neto": "2015355376.34"
+        }
+       },
+       "totales": {
+        "MONTO_PIA": {
+         "antes": "86322078932.00",
+         "despues": "86322078932.00"
+        },
+        "MONTO_PIM": {
+         "antes": "127010504756.00",
+         "despues": "128048711048.00"
+        },
+        "MONTO_RECAUDADO_ENERO": {
+         "antes": "30604749762.48",
+         "despues": "30608019707.48"
+        },
+        "MONTO_RECAUDADO_FEBRERO": {
+         "antes": "15973502964.73",
+         "despues": "15973502964.73"
+        },
+        "MONTO_RECAUDADO_MARZO": {
+         "antes": "7826643673.48",
+         "despues": "7826643673.48"
+        },
+        "MONTO_RECAUDADO_ABRIL": {
+         "antes": "7597272945.82",
+         "despues": "7597272945.82"
+        },
+        "MONTO_RECAUDADO_MAYO": {
+         "antes": "7135555043.77",
+         "despues": "7135555043.77"
+        },
+        "MONTO_RECAUDADO_JUNIO": {
+         "antes": "6089209125.46",
+         "despues": "6089209165.46"
+        },
+        "MONTO_RECAUDADO_JULIO": {
+         "antes": "14551266727.00",
+         "despues": "14551099578.84"
+        },
+        "MONTO_RECAUDADO_AGOSTO": {
+         "antes": "14279348018.74",
+         "despues": "14279342469.73"
+        },
+        "MONTO_RECAUDADO_SEPTIEMBRE": {
+         "antes": "6392069263.86",
+         "despues": "6392098955.51"
+        },
+        "MONTO_RECAUDADO_OCTUBRE": {
+         "antes": "5942897095.44",
+         "despues": "6071030819.39"
+        },
+        "MONTO_RECAUDADO_NOVIEMBRE": {
+         "antes": "5182278147.98",
+         "despues": "8369119052.14"
+        },
+        "MONTO_RECAUDADO_DICIEMBRE": {
+         "antes": "331096460.12",
+         "despues": "2529815277.11"
+        },
+        "MONTO_RECAUDADO_ANUAL": {
+         "antes": "121905889228.88",
+         "despues": "127422709653.46"
+        }
+       }
+      }
      }
     },
-    "latest": "20261211T140254Z"
+    "latest": "20261218T140113Z"
    },
    "2025": {
     "publications": {
@@ -6708,5 +7341,5 @@
    }
   }
  },
- "updated_at": "2026-12-12T12:49:39Z"
+ "updated_at": "2026-12-19T02:46:25Z"
 }
